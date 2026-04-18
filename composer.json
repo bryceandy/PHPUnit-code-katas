@@ -2,7 +2,7 @@
     "name": "bryceandy/phpunit-code-katas",
     "description": "Testing common PHP algorithms",
     "require": {
-        "phpunit/phpunit": "^9.3.3"
+        "phpunit/phpunit": "^12.5.22"
     },
     "autoload": {
         "psr-4": {
